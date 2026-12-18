@@ -1,0 +1,6 @@
+{
+  "name": "ContractorOS",
+  "description": "Construction management SaaS for Indian contractors to manage projects, daily site reports, labour wages, materials, expenses, clients, GST invoices, payments, and Razorpay subscriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
